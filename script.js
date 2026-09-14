@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "https://mental-health-signal-3yjf.onrender.com/"; // change this if your backend is running elsewhere
+  const API_BASE = "https://mental-health-signal-3yjf.onrender.com"; // change this if your backend is running elsewhere
 
   const form = document.getElementById("predict-form");
   const submitBtn = document.getElementById("submit-btn");
